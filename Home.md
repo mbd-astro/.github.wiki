@@ -1,1 +1,1 @@
-Welcome to the Howell Group Wiki!
+Welcome to the Public Howell Group Wiki!
